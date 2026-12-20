@@ -1,0 +1,27 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Editors and operating system
+.vscode/
+.idea/
+.DS_Store
+
+# Evaluation output (the datasets are tracked, the reports are not)
+evals/reports/*
+!evals/reports/.gitkeep
